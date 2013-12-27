@@ -3,7 +3,7 @@
 
 Name:             apache-%{short_name}
 Version:          1.3
-Release:          19%{?dist}
+Release:          20%{?dist}
 Summary:          Simple XPath interpreter
 
 Group:            Development/Libraries
@@ -70,6 +70,9 @@ This package contains the API documentation for %{name}.
 %doc LICENSE.txt NOTICE.txt
 
 %changelog
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 1.3-20
+- Mass rebuild 2013-12-27
+
 * Fri Sep 20 2013 Mikolaj Izdebski <mizdebsk@redhat.com> - 1.3-19
 - Add BuildRequires on apache-commons-parent >= 26-7
 
